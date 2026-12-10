@@ -1,9 +1,11 @@
 {
+    "Gautam Kamath (chair)" : "New York University",
     "Nicolas Papernot" : "University of Toronto & Vector Institute",
     "Carmela Troncoso" : "EPFL & MPI-SP",
     "Bo Li" : "University of Illinois at Urbana–Champaign",
     "Zico Kolter" : "Carnegie Mellon University",
     "Somesh Jha" : "University of Wisconsin–Madison",
-    "Timnit Gebru" :"Distributed AI Research Institute",
-    "Konrad Rieck" : "BIFOLD & TU Berlin"
+    "Konrad Rieck" : "BIFOLD & TU Berlin",
+    "Virginia Smith" : "Carnegie Mellon University",
+    "Heidy Khlaaf" : "AI Now Institute"
 }
