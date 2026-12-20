@@ -180,3 +180,35 @@ section.section .container a {
   line-height: 1.45;
   color: #6a6a6a;
 }
+
+/* Keep the additional Venue link within the desktop navigation bar. */
+@media screen and (min-width: 1024px) and (max-width: 1299px) {
+  header .navbar.is-spaced {
+    padding-inline: clamp(0.5rem, 50vw - 33rem, 4rem);
+  }
+  header .navbar-item.pr-6 {
+    padding-right: 1rem !important;
+  }
+  header .navbar-start .navbar-item {
+    padding-inline: clamp(0.3rem, 5vw - 3rem, 0.75rem);
+  }
+  header .navbar-end .navbar-item {
+    padding-inline: 0.5rem !important;
+  }
+}
+
+/* Venue information */
+.venue-intro img {
+  width: 100%;
+  height: auto;
+}
+.venue-travel,
+.venue-contact {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e6e6e6;
+}
+.venue-contact img {
+  max-width: 100%;
+  height: auto;
+}

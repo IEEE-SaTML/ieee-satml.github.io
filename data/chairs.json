@@ -1,6 +1,6 @@
 {
     "General chair": [
-        [ "Giovanni Apruzzese", "Reykjavik University" ]
+        [ "Giovanni Apruzzese", "Reykjavík University" ]
     ],
     "Program chairs": [
         [ "Fabio Pierazzi", "University College London" ],
@@ -16,10 +16,14 @@
     "Publication chair" : [
         [ "Blaine Hoak", "University of Texas at Dallas" ]
     ],
+    "Registration Waiver chairs" : [
+        [ "Zeya Umayya", "IIIT-Delhi" ],
+        [ "Mario D'Onghia", "University College London" ]
+    ],
     "Social media chair": 
         [ "Gautam Kamath", "New York University" ],
     "Web chairs": [
-        [ "Miguel Faisco", "Reykjavik University" ],
+        [ "Miguel Faisco", "Reykjavík University" ],
         [ "Stefan Czybik", "BIFOLD & TU Berlin"], 
         [ "Thorsten Eisenhofer", "CISPA Helmholtz Center for Information Security" ]
     ]

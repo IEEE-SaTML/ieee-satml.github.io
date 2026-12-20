@@ -4,65 +4,9 @@ menu_order: 400
 menu_title: Attend
 slug: attend
 
-<!-- ## Venue
+For the conference location and directions from the airport or city center, see [Venue information](/venue/).
 
-The conference will take place at the Technical University of Munich (TUM), in Munich, Germany. The building is Theresianum, Room 602.
-
-The address is <a href="https://maps.app.goo.gl/2vSYSGg9PkZCZFaFA">Arcisstr. 21, 80333 Munich</a>, with access from <a href="https://www.google.com/maps/place/Theresienstra%C3%9Fe+90,+80333+M%C3%BCnchen,+Germany/@48.1502864,11.569307,18.25z/data=!4m6!3m5!1s">Theresienstraße 90, 80333 Munich</a>. 
-
-The official address is Theresienstraße 90, but there are several buildings sharing that address. The entrance to the conference venue is on the south side of Theresienstraße, halfway along the block between Luisenstraße (to the west) and Arcisstraße (to the east). Please see <a href="https://nav.tum.de/en/room/0506.EG.602">this map</a> for more information.
-
-The main campus of the Technical University of Munich is located near Munich Central Station and is easily accessible by public transport. There is very little parking in the immediate vicinity. Munich’s main airport is München Flughafen / Munich Airport (MUC). Munich is also accessible by train (e.g., 3.5 hrs from Frankfurt Airport).
-
-## Registration
-
-The registration for the conference is open and can be accessed via the <a href="https://cvent.me/50dM5d">registration website</a>.
-
-### Financial Support
-
-We are committed to enabling broad participation in the conference. Individuals who are unable to cover the registration fee or travel expenses may apply for financial support. Support may include a registration fee waiver and/or a travel grant. Applications can be submitted through the following [application form](https://forms.gle/S9VLdB1issmbt3BfA).
-
-### Volunteer Application
-
-Apply to volunteer for SaTML 2026 and be considered for complimentary registration in exchange for event support: [Application Form](https://docs.google.com/forms/d/e/1FAIpQLScXq18h3XyGucLCT8poeBUrs0f0EgBsBwQya9T7ImZaaNj6dA/viewform). There is no fixed deadline, applications are reviewed on a first-come, first-served basis.
-
-## Accommodation
-
-Below you find a list of selected hotels that are within walking distance or have very good public transport connections. We do not have any hotel contingents, so availability must be requested individually. The well-known booking portals offer, of course, an even larger selection with current capacities.
-
-- **Motel One München Hauptbahnhof (3 stars)** [Link](https://www.motel-one.com/de/hotels/muenchen/hotel-muenchen-hauptbahnhof/)
-    - Luisenstraße 4 – 80333 Munich
-    - +49 89 27782660
-
-- **Ruby Lilly Hotel Munich** [Link](https://www.ruby-hotels.com/en/destinations/munich/ruby-lilly)
-    - Dachauer Straße 37 – 80335 Munich
-    - +49 89 954570820 
-
-- **NH Collection München Bavaria (4 stars)** [Link](https://www.nh-hotels.com/de/hotel/nh-collection-muenchen-bavaria)
-    - Arnulfstr. 2 – 80335 Munich
-    - +49 30 22388599
-
-- **Hotel Europa (4 stars)** [Link](https://hotel-europa.de/de/zimmer-und-preise/angebote-und-preise.html)
-    - Dachauer Str. 115 – 80335 Munich
-    - +49 89 542420
-
-- **KING’s Hotel First (4 stars)** [Link](https://www.kingshotels.de/first-hotel-muenchen/)
-    - Dachauer Str. 13 – 80335 Munich
-    - +49 89 551870
-
-- **Rocco Forte The Charles Hotel (5 stars)** [Link](https://www.roccofortehotels.com/de/hotels-and-resorts/the-charles-hotel)
-    - Sopienstr. 28 – 80333 Munich
-    - +49 89 5445550
-
-- **Hotel Bayerischer Hof (5 stars)** [Link](https://www.bayerischerhof.de/de/index.html)
-    - Promenadeplatz 2-6 – 80333 Munich
-    - +49 69 380789655
-
-## Visa Support
-
-Should you require a visa support letter to attend the conference, please remember to indicate this during the <a href="https://cvent.me/50dM5d">registration process</a>. It can take a long time to get a visa for Germany. We will review and process visa support letters every two weeks, so please take into consideration this time when planning your visa application. -->
-
-We look forward to welcoming you to IEEE SaTML 2027. This page will be updated as the conference approaches with information on registration, travel, accommodation, visa support, the venue, and other practical details to help you plan your visit.
+We will publish registration, accommodation and visa support details here as they become available.
 
 ## Code of Conduct
 
