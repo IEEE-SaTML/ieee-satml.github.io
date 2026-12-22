@@ -32,7 +32,7 @@ subtitle: Workshop on Incentives and Contribution Evaluation
 website: https://wice-satml.github.io/
 footer: **Organizers:** Balázs Pejó, Steve Drew, Qiang Tang, and Delio Jaramillo-Velez
 
-Collaborative machine learning only succeeds if participation is worthwhile. WICE is the first workshop at a security venue dedicated to contribution evaluation and incentives in collaborative learning: Shapley-based data valuation, manipulation-resistant and privacy-compatible contribution scores, free-rider and misbehavior detection, incentive mechanisms, and credit assignment in multi-agent systems. The half-day program features an invited keynote, a tutorial, contributed short papers (published in the proceedings), and a panel with academia and industry. Paper submission deadline: December 18, 2026.
+Collaborative machine learning only succeeds if participation is worthwhile. WICE is the first workshop at a security venue dedicated to contribution evaluation and incentives in collaborative learning: Shapley-based data valuation, manipulation-resistant and privacy-compatible contribution scores, free-rider and misbehavior detection, incentive mechanisms, and credit assignment in multi-agent systems. The half-day program features an invited keynote, a tutorial, contributed short papers (published in the proceedings), and a panel with academia and industry. Paper submission deadline: January 03, 2027.
 
 :::
 
