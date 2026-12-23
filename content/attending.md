@@ -34,10 +34,10 @@ Includes all main conference sessions (including the Competitions) held between 
 
 | Category | Early | Late |
 | :--- | ---: | ---: |
-| Full, IEEE member | 125'000 | 156'000 |
-| Full, non-member | 150'000 |187'600 |
-| Student, IEEE member | 87'500 |109'000 |
-| Student, non-member | 105'000 |131'000 |
+| Full, IEEE member | 125'000 ISK | 156'000 ISK |
+| Full, non-member | 150'000 ISK |187'600 ISK |
+| Student, IEEE member | 87'500 ISK |109'000 ISK |
+| Student, non-member | 105'000 ISK |131'000 ISK |
 
 ### Workshop only (May 3)
 
@@ -45,10 +45,10 @@ With a workshop registration, you can attend any [workshop](/workshops/) (held o
 
 | Category | Early | Late |
 | :--- | ---: | ---: |
-| Full, IEEE member | 38'500 | 48'000 |
-| Full, non-member | 46'000 |58'000 |
-| Student, IEEE member | 27'000 |34'000 |
-| Student, non-member | 32'700 |40'000 |
+| Full, IEEE member | 38'500 ISK | 48'000 ISK |
+| Full, non-member | 46'000 ISK |58'000 ISK |
+| Student, IEEE member | 27'000 ISK |34'000 ISK |
+| Student, non-member | 32'700 ISK |40'000 ISK |
 
 ### Main conference and workshop (May 3–6)
 
@@ -56,16 +56,16 @@ The combined package includes the workshop on May 3 and the main conference on M
 
 | Category | Early | Late |
 | :--- | ---: | ---: |
-| Full, IEEE member |146'900 | 183'000 |
-| Full, non-member |176'800 |221'000 |
-| Student, IEEE member |103'000 |128'700 |
-| Student, non-member | 123'600 |155'000 |
+| Full, IEEE member |146'900 ISK | 183'000 ISK |
+| Full, non-member |176'800 ISK |221'000 ISK |
+| Student, IEEE member |103'000 ISK |128'700 ISK |
+| Student, non-member | 123'600 ISK |155'000 ISK |
 
 ## Accommodation
 
-KOMUM has reserved rooms for SaTML participants at [Hilton Reykjavík](https://www.hilton.com/en/hotels/kefhfhi-hilton-reykjavik/), the conference venue, and [Hotel Cabin](https://hotelcabin.is/en/).
+KOMUM has reserved rooms at fixed rates for SaTML participants at [Hilton Reykjavík](https://www.hilton.com/en/hotels/kefhfhi-hilton-reykjavik/), the conference venue, and [Hotel Cabin](https://hotelcabin.is/en/).  
 
-You can book a room through the conference registration form. Hotel rates include breakfast and all taxes. **Full payment is due when you book your room.** We recommend booking early, as rooms in Reykjavík can fill up quickly during the conference dates.
+You can book a room through the conference registration form. Hotel rates include breakfast and all taxes. **Full payment is due when you book your room.** Please note that the currently-reserved rooms at these hotels will be freed _after February 2nd_, meaning that the rates and availability will not be guaranteed. More generally, we recommend booking early: rooms in Reykjavík can fill up quickly in late Spring (and especially so during the conference dates).
 
 ### Hilton Reykjavik (Conference venue)
 
@@ -76,7 +76,7 @@ The hotel restaurant offers a variety of international cuisines, including Frenc
 
 The hotel is conveniently located approximately 4 km from Reykjavík Domestic Airport. Guests can also benefit from the hotel's tour desk and concierge services, as well as attentive staff and excellent service.
 
-Room prices (including breafkase and all taxes):
+Room prices (including breakfast and all taxes):
 
 * Standard single		 ISK 41.500
 * Standard double / twin 	 ISK 45.800
@@ -118,9 +118,9 @@ The cancellation fee depends on how far in advance you cancel.
 
 | Time before the conference | Cancellation fee |
 | :--- | ---: |
-| 61 days or more | 10% |
-| 31–60 days | 50% |
-| 30 days or fewer | No refund |
+| 61 days or more (before March 3rd) | 10% |
+| 31–60 days (between March 4th and April 2nd) | 50% |
+| 30 days or fewer (after April 2nd)| No refund |
 
 For the exact cutoff that applies to your booking, or to change or cancel a hotel reservation, please contact KOMUM.
 
