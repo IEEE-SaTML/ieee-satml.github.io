@@ -32,7 +32,7 @@ All registration fees below are in Icelandic króna (ISK). The early registratio
 
 Includes all main conference sessions (including the Competitions) held between May 4th and May 6th. It also includes access to the welcome reception on May 4th, as well as lunches and refreshments during the coffee breaks held throughout the conference. 
 
-| Category | Early | Late |
+| Category | Early (on or before Feb 2nd) | Late (after Feb 2nd) |
 | :--- | ---: | ---: |
 | Full, IEEE member | 125,000 ISK | 156,000 ISK |
 | Full, non-member | 150,000 ISK |187,600 ISK |
@@ -43,7 +43,7 @@ Includes all main conference sessions (including the Competitions) held between 
 
 With a workshop registration, you can attend any [workshop](/workshops/) (held on May 3rd) without registering for the main conference. It also allows access to the lunch and coffee breaks on May 3rd.
 
-| Category | Early | Late |
+| Category | Early (on or before Feb 2nd) | Late (after Feb 2nd) |
 | :--- | ---: | ---: |
 | Full, IEEE member | 38,500 ISK | 48,000 ISK |
 | Full, non-member | 46,000 ISK |58,000 ISK |
@@ -54,7 +54,7 @@ With a workshop registration, you can attend any [workshop](/workshops/) (held o
 
 The combined package includes the workshop on May 3 and the main conference on May 4–6.
 
-| Category | Early | Late |
+| Category | Early (on or before Feb 2nd) | Late (after Feb 2nd) |
 | :--- | ---: | ---: |
 | Full, IEEE member |146,900 ISK | 183,000 ISK |
 | Full, non-member |176,800 ISK |221,000 ISK |
@@ -65,7 +65,7 @@ The combined package includes the workshop on May 3 and the main conference on M
 
 KOMUM has reserved rooms at fixed rates for SaTML participants at [Hilton Reykjavík](https://www.hilton.com/en/hotels/kefhfhi-hilton-reykjavik/), the conference venue, and [Hotel Cabin](https://hotelcabin.is/en/).  
 
-You can book a room through the conference registration form. Hotel rates include breakfast and all taxes. **Full payment is due when you book your room.** Please note that the currently-reserved rooms at these hotels will be freed _after February 2nd_, meaning that the rates and availability will not be guaranteed. More generally, we recommend booking early: rooms in Reykjavík can fill up quickly in late Spring (and especially so during the conference dates).
+You can book a room through the conference registration form. Hotel rates include breakfast and all taxes. **Full payment is due when you book your room.** Please note that **the currently-reserved rooms at these hotels will be freed _after February 2nd_, meaning that the rates and availability will not be guaranteed** after February 2nd. More generally, we recommend booking early: rooms in Reykjavík can fill up quickly in late Spring (and especially so during the conference dates).
 
 ### Hilton Reykjavik (Conference venue)
 
