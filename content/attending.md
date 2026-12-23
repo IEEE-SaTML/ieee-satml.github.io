@@ -14,7 +14,7 @@ IEEE SaTML 2027 will take place at **Hilton Reykjavík, Iceland**, from **May 3�
 
 The registration form can be accessed at this link: [https://kom.eventsair.com/satml-2027/first](https://kom.eventsair.com/satml-2027/first)
 
-If the registration fee would prevent you from attending, please see [Registration Waivers](/registration-waivers/) before paying.
+We provide the opportunity for a small number of individuals to obtain a waiver to their registration fees. Please see [Registration Waivers](/registration-waivers/) for more details.
 
 When registration opens, you can register for the main conference, a workshop, or both through the same form.
 
@@ -34,10 +34,10 @@ Includes all main conference sessions (including the Competitions) held between 
 
 | Category | Early | Late |
 | :--- | ---: | ---: |
-| Full, IEEE member | 125'000 ISK | 156'000 ISK |
-| Full, non-member | 150'000 ISK |187'600 ISK |
-| Student, IEEE member | 87'500 ISK |109'000 ISK |
-| Student, non-member | 105'000 ISK |131'000 ISK |
+| Full, IEEE member | 125,000 ISK | 156,000 ISK |
+| Full, non-member | 150,000 ISK |187,600 ISK |
+| Student, IEEE member | 87,500 ISK |109,000 ISK |
+| Student, non-member | 105,000 ISK |131,000 ISK |
 
 ### Workshop only (May 3)
 
@@ -45,10 +45,10 @@ With a workshop registration, you can attend any [workshop](/workshops/) (held o
 
 | Category | Early | Late |
 | :--- | ---: | ---: |
-| Full, IEEE member | 38'500 ISK | 48'000 ISK |
-| Full, non-member | 46'000 ISK |58'000 ISK |
-| Student, IEEE member | 27'000 ISK |34'000 ISK |
-| Student, non-member | 32'700 ISK |40'000 ISK |
+| Full, IEEE member | 38,500 ISK | 48,000 ISK |
+| Full, non-member | 46,000 ISK |58,000 ISK |
+| Student, IEEE member | 27,000 ISK |34,000 ISK |
+| Student, non-member | 32,700 ISK |40,000 ISK |
 
 ### Main conference and workshop (May 3–6)
 
@@ -56,10 +56,10 @@ The combined package includes the workshop on May 3 and the main conference on M
 
 | Category | Early | Late |
 | :--- | ---: | ---: |
-| Full, IEEE member |146'900 ISK | 183'000 ISK |
-| Full, non-member |176'800 ISK |221'000 ISK |
-| Student, IEEE member |103'000 ISK |128'700 ISK |
-| Student, non-member | 123'600 ISK |155'000 ISK |
+| Full, IEEE member |146,900 ISK | 183,000 ISK |
+| Full, non-member |176,800 ISK |221,000 ISK |
+| Student, IEEE member |103,000 ISK |128,700 ISK |
+| Student, non-member | 123,600 ISK |155,000 ISK |
 
 ## Accommodation
 
@@ -78,8 +78,8 @@ The hotel is conveniently located approximately 4 km from Reykjavík Domestic Ai
 
 Room prices (including breakfast and all taxes):
 
-* Standard single		 ISK 41.500
-* Standard double / twin 	 ISK 45.800
+* Standard single		 ISK 41,500
+* Standard double / twin 	 ISK 45,800
 
 ### Hotel Cabin
 [Hotel Cabin](https://hotelcabin.is/en/) is conveniently located in Reykjavík's eastern district, just 700 metres from Laugardalslaug geothermal swimming pool and 400 metres from the Sculpture and Shore Walk promenade. Reykjavík city centre is approximately 1.5 km away. It is approximately 1km away from the conference venue.
@@ -91,10 +91,10 @@ Reykjavík Zoo and Family Park are approximately a 10-minute walk from the hotel
 
 Rooms prices (including breakfast and all taxes):
 
-* Standard single 		ISK 21.900
-* Standard double 	ISK 26.600
-* Superior single 		ISK 28.400
-* Superior double 	ISK 32.400
+* Standard single 		ISK 21,900
+* Standard double 	ISK 26,600
+* Superior single 		ISK 28,400
+* Superior double 	ISK 32,400
 
 
 
