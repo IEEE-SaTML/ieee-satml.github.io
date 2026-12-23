@@ -122,7 +122,7 @@ The cancellation fee depends on how far in advance you cancel.
 | 31–60 days (between March 4th and April 2nd) | 50% |
 | 30 days or fewer (after April 2nd)| No refund |
 
-For the exact cutoff that applies to your booking, or to change or cancel a hotel reservation, please contact KOMUM.
+To change or cancel a hotel reservation, please contact KOMUM.
 
 <hr/>
 
